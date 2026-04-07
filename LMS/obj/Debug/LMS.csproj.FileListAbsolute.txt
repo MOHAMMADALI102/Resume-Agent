@@ -1,0 +1,4 @@
+c:\users\dell\documents\visual studio 2010\Projects\LMS\LMS\bin\LMS.dll
+c:\users\dell\documents\visual studio 2010\Projects\LMS\LMS\bin\LMS.pdb
+c:\users\dell\documents\visual studio 2010\Projects\LMS\LMS\obj\Debug\LMS.dll
+c:\users\dell\documents\visual studio 2010\Projects\LMS\LMS\obj\Debug\LMS.pdb
