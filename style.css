@@ -1,0 +1,377 @@
+:root {
+    /* Color Palette - Modern Executive V4 */
+    --slate-900: #0F172A;
+    --slate-800: #1E293B;
+    --slate-700: #334155;
+    --slate-500: #64748B;
+    --slate-100: #F1F5F9;
+    --blue-600: #2563EB;
+    --blue-500: #3B82F6;
+    --background: #F8FAFC;
+    --white: #FFFFFF;
+    --border: #E2E8F0;
+    --shadow-subtle: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--slate-800);
+    background: var(--background);
+    line-height: 1.5;
+}
+
+.app-header {
+    height: 60px;
+    background: var(--white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1.5rem;
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo h1 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.2rem;
+    color: var(--slate-900);
+}
+
+.logo h1 span { color: var(--blue-600); }
+
+.app-main {
+    display: flex;
+    height: calc(100vh - 60px);
+}
+
+/* Editor (Left) */
+.editor-pane {
+    flex: 0 0 420px;
+    background: var(--slate-100);
+    padding: 1.5rem;
+    overflow-y: auto;
+}
+
+.editor-card {
+    background: var(--white);
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: var(--shadow-subtle);
+}
+
+.form-section {
+    margin-bottom: 1.5rem;
+}
+
+.form-section h3 {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--slate-500);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.input-group { margin-bottom: 1rem; }
+.input-group label { display: block; font-size: 0.75rem; font-weight: 600; margin-bottom: 0.3rem; }
+input, textarea {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    font-size: 0.85rem;
+    transition: all 0.2s;
+}
+
+input:focus { border-color: var(--blue-600); outline: none; box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1); }
+
+/* Preview (Right) */
+.preview-pane {
+    flex: 1;
+    background: #CBD5E1;
+    padding: 2.5rem;
+    overflow-y: auto;
+    display: flex;
+    justify-content: center;
+}
+
+#resumePreview {
+    width: 210mm;
+    min-height: 297mm;
+    background: var(--white);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* --- Executive Design V4 Structure --- */
+.resume-layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 297mm;
+}
+
+.resume-header {
+    background-color: var(--white);
+    padding: 3rem 3rem 2rem 3rem;
+    border-bottom: 4px solid var(--blue-600);
+}
+
+.resume-body {
+    display: flex;
+    flex: 1;
+}
+
+.resume-sidebar {
+    width: 30%;
+    background-color: var(--slate-900);
+    color: var(--white);
+    padding: 2.5rem 1.8rem;
+}
+
+.resume-main {
+    width: 70%;
+    padding: 2.5rem 3rem;
+}
+
+/* Typography V4 */
+.res-name {
+    font-family: 'Outfit', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--slate-900);
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin-bottom: 0.5rem;
+}
+
+.res-title {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--blue-600);
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+}
+
+.sec-title {
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: var(--slate-900);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.sec-title::after {
+    content: '';
+    flex: 1;
+    height: 1.5px;
+    background: var(--border);
+}
+
+.side-title {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--blue-500);
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    margin-bottom: 1.2rem;
+}
+
+/* Skills & Contact */
+.skills-container { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.skill-pill {
+    background: var(--slate-800);
+    color: #CBD5E1;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.contact-list { list-style: none; font-size: 0.75rem; color: #94A3B8; }
+.contact-list li { margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.8rem; }
+
+/* Experience & Education */
+.experience-item { margin-bottom: 2rem; }
+.exp-header { display: flex; justify-content: space-between; margin-bottom: 0.4rem; }
+.exp-company { font-size: 0.95rem; font-weight: 700; color: var(--slate-900); }
+.exp-dates { font-size: 0.8rem; font-weight: 700; color: var(--blue-600); }
+.exp-desc { font-size: 0.85rem; color: var(--slate-700); line-height: 1.7; }
+
+/* Buttons */
+.btn {
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s;
+}
+
+.btn-primary { background: var(--blue-600); color: var(--white); }
+.btn-primary:hover { background: #1D4ED8; }
+
+.actions { display: flex; align-items: center; gap: 1rem; }
+
+.save-status {
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #10B981;
+    background: #ECFDF5;
+    padding: 2px 8px;
+    border-radius: 12px;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.save-status.show { opacity: 1; }
+
+.btn-ghost {
+    background: transparent;
+    color: var(--blue-600);
+    border: 1px dashed var(--blue-600);
+    width: 100%;
+    margin-top: 0.5rem;
+}
+
+.btn-ghost:hover { background: rgba(37, 99, 235, 0.05); }
+
+.btn-delete {
+    background: #FEE2E2;
+    color: #EF4444;
+    font-size: 0.7rem;
+    padding: 4px 8px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    margin-top: 0.5rem;
+}
+
+.dynamic-item {
+    background: var(--slate-100);
+    padding: 1rem;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    border: 1px solid var(--border);
+}
+
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+/* View Management */
+.view-container {
+    width: 100%;
+    padding: 2rem;
+    animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.view-hidden { display: none !important; }
+
+/* Home / Gallery */
+.hero-section {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding: 2rem 0;
+}
+
+.hero-section h2 { font-family: 'Outfit', sans-serif; font-size: 2.5rem; color: var(--slate-900); margin-bottom: 0.5rem; }
+.hero-section p { color: var(--slate-500); font-size: 1.1rem; }
+
+.template-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.template-card {
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow-subtle);
+    border: 1px solid var(--border);
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.template-card:hover { 
+    transform: translateY(-8px); 
+    box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1);
+    border-color: var(--blue-500);
+}
+
+.template-preview {
+    height: 320px;
+    background: #E2E8F0;
+    position: relative;
+    overflow: hidden;
+}
+
+.template-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.template-info {
+    padding: 1.25rem;
+    border-top: 1px solid var(--border);
+}
+
+.template-info h4 { font-size: 1rem; color: var(--slate-900); margin-bottom: 0.25rem; }
+.template-info p { font-size: 0.8rem; color: var(--slate-500); }
+
+/* Admin Panel */
+.admin-panel {
+    max-width: 600px;
+    margin: 4rem auto;
+}
+
+.admin-header { text-align: center; margin-bottom: 2rem; }
+.admin-task-card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow-subtle);
+    border: 1px solid var(--border);
+}
+
+.admin-status {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    border-radius: 6px;
+    background: var(--slate-100);
+    font-size: 0.85rem;
+    color: var(--slate-700);
+    text-align: center;
+}
+
+/* Editor Layout Adjustments */
+.app-editor-layout {
+    display: flex;
+    height: calc(100vh - 100px);
+    width: 100%;
+}
+
+.editor-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; }
+.btn-clear { background: transparent; border: none; color: #EF4444; font-size: 0.75rem; font-weight: 600; cursor: pointer; }
+
+/* Responsive */
+@media (max-width: 1000px) {
+    .app-editor-layout { flex-direction: column; }
+    .editor-pane { width: 100%; height: auto; }
+}
