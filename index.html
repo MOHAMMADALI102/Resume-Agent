@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Agent | Ultra-Premium Builder</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="app-header">
+        <div class="logo" id="navHome" style="cursor: pointer;">
+            <span class="logo-icon">🚀</span>
+            <h1>Resume<span>Agent</span></h1>
+        </div>
+        <div class="actions">
+            <span id="saveStatus" class="save-status">✓ Saved</span>
+            <button id="downloadBtn" class="btn btn-primary view-editor-only">
+                <i data-lucide="download"></i>
+                Download PDF
+            </button>
+            <button id="navAdmin" class="btn btn-secondary">Admin</button>
+        </div>
+    </header>
+
+    <main class="app-main">
+        <!-- VIEW 1: LANDING PAGE (HOME) -->
+        <section id="viewHome" class="view-container">
+            <div class="hero-section">
+                <h2>Select Your Design</h2>
+                <p>Choose a professional template to get started with your story.</p>
+            </div>
+            <div id="templateGallery" class="template-grid">
+                <!-- Templates will be injected here -->
+            </div>
+        </section>
+
+        <!-- VIEW 2: EDITOR (CURRENT) -->
+        <section id="viewEditor" class="view-container view-hidden">
+            <div class="app-editor-layout">
+                <section class="editor-pane">
+                    <div class="editor-card">
+                        <div class="editor-header">
+                            <h2>Design Your Story</h2>
+                            <button id="resetBtn" class="btn-clear">Clear All</button>
+                        </div>
+                        <form id="resumeForm">
+                            <!-- Personal Info -->
+                            <div class="form-section">
+                                <h3><i data-lucide="user"></i> Personal Details</h3>
+                                <div class="grid-2">
+                                    <div class="input-group">
+                                        <label for="name">Full Name</label>
+                                        <input type="text" id="name" placeholder="John Doe">
+                                    </div>
+                                    <div class="input-group">
+                                        <label for="title">Profession</label>
+                                        <input type="text" id="title" placeholder="Senior Architect">
+                                    </div>
+                                </div>
+                                <div class="grid-2">
+                                    <div class="input-group">
+                                        <label for="email">Email</label>
+                                        <input type="email" id="email" placeholder="email@example.com">
+                                    </div>
+                                    <div class="input-group">
+                                        <label for="phone">Phone</label>
+                                        <input type="text" id="phone" placeholder="+1 234 567 890">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Summary -->
+                            <div class="form-section">
+                                <h3><i data-lucide="file-text"></i> Professional Summary</h3>
+                                <textarea id="summary" rows="3" placeholder="Write a brief professional overview..."></textarea>
+                            </div>
+
+                            <!-- Experience & Education -->
+                            <div id="dynamicSections">
+                                <div class="form-section">
+                                    <h3><i data-lucide="briefcase"></i> Experience</h3>
+                                    <div id="experienceList" class="dynamic-list"></div>
+                                    <button type="button" class="btn btn-ghost" id="addExp">+ Add Experience</button>
+                                </div>
+                                <div class="form-section">
+                                    <h3><i data-lucide="graduation-cap"></i> Education</h3>
+                                    <div id="educationList" class="dynamic-list"></div>
+                                    <button type="button" class="btn btn-ghost" id="addEdu">+ Add Education</button>
+                                </div>
+                            </div>
+
+                            <!-- Skills -->
+                            <div class="form-section">
+                                <h3><i data-lucide="cpu"></i> Skills</h3>
+                                <input type="text" id="skillsInput" placeholder="Python, Design, Strategy">
+                            </div>
+                        </form>
+                    </div>
+                </section>
+                
+                <section class="preview-pane">
+                    <div id="resumePreview" class="resume-card-material"></div>
+                </section>
+            </div>
+        </section>
+
+        <!-- VIEW 3: ADMIN PANEL -->
+        <section id="viewAdmin" class="view-container view-hidden">
+            <div class="admin-panel">
+                <div class="admin-header">
+                    <h2>AI Template Generator</h2>
+                    <p>Enter a prompt to auto-create a new professional template using Python Turtle.</p>
+                </div>
+                <div class="admin-task-card">
+                    <div class="input-group">
+                        <label>AI Prompt</label>
+                        <textarea id="adminPrompt" rows="4" placeholder="e.g. 'Modern Minimalist Ocean Breeze with Serif fonts'"></textarea>
+                    </div>
+                    <button id="generateTemplate" class="btn btn-primary" style="width: 100%; height: 50px;">
+                        <i data-lucide="sparkles"></i>
+                        Auto-Create Template
+                    </button>
+                    <div id="adminStatus" class="admin-status">
+                        Waiting for prompt...
+                    </div>
+                </div>
+                <div class="admin-note">
+                    <p><strong>Note:</strong> Generating will trigger the Python AI engine to create a new Theme JSON and a Turtle-drawn preview.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+[
+    {
+        "id": "classic-executive",
+        "name": "Classic Executive",
+        "description": "Professional 70/30 layout with deep navy accents for leadership roles.",
+        "preview": "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=400&h=600&fit=crop",
+        "theme": { "primary": "#0F172A", "secondary": "#2563EB", "sidebar": "#0F172A", "background": "#F8FAFC", "layout": "split-70-30" }
+    },
+    {
+        "id": "ocean-breeze",
+        "name": "Ocean Breeze",
+        "description": "Minimalist single-column design with calming teal for modern creatives.",
+        "preview": "https://images.unsplash.com/photo-1544022613-e87f17a7845b?w=400&h=600&fit=crop",
+        "theme": { "primary": "#134E4A", "secondary": "#0D9488", "sidebar": "#F0FDFA", "background": "#FFFFFF", "layout": "single-col" }
+    },
+    {
+        "id": "sunset-gold",
+        "name": "Sunset Gold",
+        "description": "Warm, high-impact 30/70 design for high-visibility professional profiles.",
+        "preview": "https://images.unsplash.com/photo-1512486130939-2c4f79935e4f?w=400&h=600&fit=crop",
+        "theme": { "primary": "#78350F", "secondary": "#D97706", "sidebar": "#78350F", "background": "#FFFBEB", "layout": "split-30-70" }
+    },
+    {
+        "id": "deep-forest",
+        "name": "Deep Forest",
+        "description": "Emerald-themed design focusing on balance and natural readability.",
+        "preview": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=400&h=600&fit=crop",
+        "theme": { "primary": "#064E3B", "secondary": "#059669", "background": "#ECFDF5", "sidebar": "#064E3B", "layout": "split-30-70" }
+    },
+    {
+        "id": "modern-noir",
+        "name": "Modern Noir",
+        "description": "Sleek monochrome design with high-contrast typography for a bold statement.",
+        "preview": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=400&h=600&fit=crop",
+        "theme": { "primary": "#000000", "secondary": "#52525B", "sidebar": "#18181B", "background": "#FFFFFF", "layout": "single-col" }
+    },
+    {
+        "id": "midnight-indigo",
+        "name": "Midnight Indigo",
+        "description": "Sophisticated deep purple accents with a 70/30 split for academic roles.",
+        "preview": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?w=400&h=600&fit=crop",
+        "theme": { "primary": "#1E1B4B", "secondary": "#4F46E5", "sidebar": "#1E1B4B", "background": "#F5F3FF", "layout": "split-70-30" }
+    },
+    {
+        "id": "royal-sapphire",
+        "name": "Royal Sapphire",
+        "description": "Noble cobalt blue and soft gold highlights for legal and corporate excellence.",
+        "preview": "https://images.unsplash.com/photo-1557683316-973673baf926?w=400&h=600&fit=crop",
+        "theme": { "primary": "#1E3A8A", "secondary": "#B45309", "sidebar": "#1E3A8A", "background": "#EFF6FF", "layout": "split-30-70" }
+    },
+    {
+        "id": "crimson-peak",
+        "name": "Crimson Peak",
+        "description": "Deep red accents and strong structural lines for executive impact.",
+        "preview": "https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=400&h=600&fit=crop",
+        "theme": { "primary": "#7F1D1D", "secondary": "#451A03", "sidebar": "#7F1D1D", "background": "#FEF2F2", "layout": "split-70-30" }
+    },
+    {
+        "id": "slate-horizon",
+        "name": "Slate Horizon",
+        "description": "Cool slate grey and cyan accents in a clean, single-column tech format.",
+        "preview": "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?w=400&h=600&fit=crop",
+        "theme": { "primary": "#334155", "secondary": "#0891B2", "sidebar": "#F8FAFC", "background": "#FFFFFF", "layout": "single-col" }
+    },
+    {
+        "id": "terracotta-rose",
+        "name": "Terracotta Rose",
+        "description": "Warm clay tones and cream backgrounds for boutique and creative profiles.",
+        "preview": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=400&h=600&fit=crop",
+        "theme": { "primary": "#7C2D12", "secondary": "#991B1B", "sidebar": "#7C2D12", "background": "#FFF7ED", "layout": "split-30-70" }
+    }
+]
